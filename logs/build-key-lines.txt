@@ -1,0 +1,15 @@
+# Key lines from the successful build log
+# full log: build-rerun-1796033390.log.gz
+
+## final lines
+✔ [34490/34492] Built main (3.2s)
+Build completed successfully (34492 jobs).
+BUILD_EXIT=0
+
+## the resource-heavy module
+✔ [34220/34492] Built New.Derivatives.Vacuum.PhysicalSignedGraphBaseChange (8742s)
+
+## error lines in the successful run (expected: none)
+
+## job count
+[34490/34492]

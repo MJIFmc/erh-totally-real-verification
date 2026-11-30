@@ -1,0 +1,44 @@
+'LiteratureERH.totallyReal_normTwist' depends on axioms: [propext,
+ Classical.choice,
+ External.averagedColmez,
+ External.dasguptaKakde,
+ External.dkswDyadicUnits,
+ Quot.sound]
+'LiteratureERH.totallyReal_poleRemovedZeta' depends on axioms: [propext,
+ Classical.choice,
+ External.averagedColmez,
+ External.dasguptaKakde,
+ External.dkswDyadicUnits,
+ Quot.sound]
+'LiteratureERH.totallyReal_uniformSign' depends on axioms: [propext,
+ Classical.choice,
+ External.averagedColmez,
+ External.dasguptaKakde,
+ External.dkswDyadicUnits,
+ Quot.sound]
+'LiteratureERH.cm_normTwist' depends on axioms: [propext,
+ Classical.choice,
+ External.averagedColmez,
+ External.dasguptaKakde,
+ External.dkswDyadicUnits,
+ Quot.sound]
+'LiteratureERH.cm_poleRemovedZeta' depends on axioms: [propext,
+ Classical.choice,
+ External.averagedColmez,
+ External.dasguptaKakde,
+ External.dkswDyadicUnits,
+ Quot.sound]
+'LiteratureERH.centralConj_normTwist' depends on axioms: [propext,
+ Classical.choice,
+ External.averagedColmez,
+ External.dasguptaKakde,
+ External.dkswDyadicUnits,
+ Quot.sound]
+'LiteratureERH.centralConj_poleRemovedZeta' depends on axioms: [propext,
+ Classical.choice,
+ External.averagedColmez,
+ External.dasguptaKakde,
+ External.dkswDyadicUnits,
+ Quot.sound]
+'DedekindZetaZeroFree.dedekindZeta_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindZetaZeroFree.heckeL_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
