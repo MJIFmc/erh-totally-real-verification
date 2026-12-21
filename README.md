@@ -63,3 +63,9 @@ The fidelity of these three Lean axioms to the printed theorems is a human readi
 Independent verification of AxiomMath/erh-totally-real, 2026-11-30.
 https://github.com/MJIFmc/erh-totally-real-verification
 ```
+
+## License
+
+MITNC-1.0 (MIT + NO CLAUDE License) — see [LICENSE](LICENSE). This repository's own
+verification material is source-available under MITNC-1.0; the upstream
+`AxiomMath/erh-totally-real` repository audited here is not included or relicensed.
